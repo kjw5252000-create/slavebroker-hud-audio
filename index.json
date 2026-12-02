@@ -1,0 +1,164 @@
+{
+ "png": "s.png",
+ "magic": "SLB1",
+ "width": 512,
+ "height": 87,
+ "bytes": 115626,
+ "clips": 25,
+ "groups": [
+  "accept",
+  "ask",
+  "bell",
+  "book",
+  "choice",
+  "dice",
+  "expand",
+  "flaw",
+  "free",
+  "groom",
+  "heal",
+  "hire",
+  "hype",
+  "offer",
+  "pick",
+  "reject",
+  "sold",
+  "stage",
+  "stamp",
+  "step",
+  "tab",
+  "talk",
+  "train",
+  "unbrand",
+  "withdraw"
+ ],
+ "f": {
+  "accept_1": [
+   0,
+   8468
+  ],
+  "ask_1": [
+   8468,
+   5012
+  ],
+  "bell_1": [
+   13480,
+   5876
+  ],
+  "book_1": [
+   19356,
+   5444
+  ],
+  "choice_1": [
+   24800,
+   5444
+  ],
+  "dice_1": [
+   30244,
+   6524
+  ],
+  "expand_1": [
+   36768,
+   5660
+  ],
+  "flaw_1": [
+   42428,
+   4796
+  ],
+  "free_1": [
+   47224,
+   8468
+  ],
+  "groom_1": [
+   55692,
+   4796
+  ],
+  "heal_1": [
+   60488,
+   4364
+  ],
+  "hire_1": [
+   64852,
+   5876
+  ],
+  "hype_1": [
+   70728,
+   5444
+  ],
+  "offer_1": [
+   76172,
+   5012
+  ],
+  "pick_1": [
+   81184,
+   3500
+  ],
+  "reject_1": [
+   84684,
+   3500
+  ],
+  "sold_1": [
+   88184,
+   5444
+  ],
+  "stage_1": [
+   93628,
+   3284
+  ],
+  "stamp_1": [
+   96912,
+   5444
+  ],
+  "step_1": [
+   102356,
+   3068
+  ],
+  "tab_1": [
+   105424,
+   3284
+  ],
+  "talk_1": [
+   108708,
+   6524
+  ],
+  "train_1": [
+   115232,
+   3500
+  ],
+  "unbrand_1": [
+   118732,
+   9980
+  ],
+  "withdraw_1": [
+   128712,
+   3500
+  ]
+ },
+ "sha256": {
+  "accept_1": "969172e4481a4f90dbb016f0fb4a25f0911759fa34939ccdc35ae822185b1db7",
+  "ask_1": "28658ff39206faa18a8aa95310a564a96a2afc360422d536379a54fffbcecf53",
+  "bell_1": "e4c033e7493a216266a38ac9c137f5e722aa0424135eaf601ad31ba9ff04cb27",
+  "book_1": "54ad59593cdd048cbdfd7911180c45c65dba1b68a3e87df335b6fdd9dcf2b6fe",
+  "choice_1": "0b74f64f28d81a4ae5b6b01b3e581869f6e2bccea36e4a3105001afd3f0fdece",
+  "dice_1": "30d6439f829c4671059f7f27d645634c26ecc7e0320eda4b78c013d237af5f57",
+  "expand_1": "086681a64259c7d0db6d7ed7d556163b1cf740cf50caffa00ee6333e0eb75367",
+  "flaw_1": "8bbc62a5b5f167ebd2bb66a674ea6377eb51283d4f3231eb2d0b2601f70796fd",
+  "free_1": "02616250422dc4eb6d285350a2299e7080d076380bd684b65f74f6fa57c049b0",
+  "groom_1": "d7a1141512b765ebc5bcc0f5a04aa61fd59629c387fe556ad07e585e914aac3e",
+  "heal_1": "b59112d935f4b8d6d1b162985f4a130d7865ebb9ab507a9d2c8bda8f34590a57",
+  "hire_1": "35f966f920968f07daeb15b9242e9f1fdba041fc9e49a23127e175d349578dbe",
+  "hype_1": "e010be5763e28c3c7beae89e65973fa763d9ff0e8873d2c19fa28afdceac4dc9",
+  "offer_1": "7aae2bb60df813a7e194f16295cc4149dbaf0d5cdadf64265974735c30797eed",
+  "pick_1": "c9eeb4a49b84b86999d00fe037cf4e37cb45d40beabc66e9b2b2463ccea18f07",
+  "reject_1": "2b261aa3206c0afb05f7cf91f702a12c7ff9a36eb9923d3bccc9e051d5ec5c9d",
+  "sold_1": "89731c89865dbbcb712d504dbe4b9e3880fb4916b072d2e45c84baef0ebe6844",
+  "stage_1": "3df20c50f3f6f9347fcd6f293a0b22caf09a29904c3acc8d2edf75749827a57e",
+  "stamp_1": "16eea0b91318937152e5f0591d05277ace633dd39bce6a1c064f8b4059ecd000",
+  "step_1": "802a8f468942bfdc803be9bf8b98ba0364de2ecf02d20feb9957fe302c1d3449",
+  "tab_1": "66b3097267f4746c2b119fe86c1fe6591c867affed82b2c345351eac16c720b7",
+  "talk_1": "59a974b46d59ffb56a746b640b633358a4dab40d51a1e3c4bda5165b7d21d7a8",
+  "train_1": "a52b51c2789016165879f58dcf85c0d2f0d2f603d86ab30645db8a8e79f72305",
+  "unbrand_1": "c49488805d90d06ec9e1c60abd56c6e69aa61e5a215cdf5bc00718312b0cd797",
+  "withdraw_1": "aee3a12a05624024685647a6568c26b0601b8a9cafc5ae37d205553216c1759f"
+ }
+}
